@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#090b12"><title>Пепел короны</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="game" aria-label="Игровое поле"></canvas>
+  <div id="hud" class="hidden">
+    <div class="top-left"><div class="hero-name">СЛЕДОПЫТ <span id="level">УР. 1</span></div><div class="bar hp"><i id="hpbar"></i></div><div class="bar xp"><i id="xpbar"></i></div><div class="small" id="stats">Здоровье 100 / 100 · Опыт 0 / 100</div><div class="small" id="skillbar"></div></div>
+    <div class="top-center"><div id="zoneName">ПЕПЕЛЬНЫЙ ПРИЧАЛ</div><small id="objective">Найди источник звона</small></div>
+    <div class="top-right"><button id="journalBtn" class="glass">Журнал</button><button id="pauseBtn" class="glass">Ⅱ</button></div>
+    <div id="toast" class="toast"></div>
+    <div id="interactHint"></div>
+    <div id="touchUI">
+      <div id="stick" class="stick"><div id="nub"></div></div>
+      <div class="actions">
+        <button data-action="skill3" class="act skill">✦<small>T</small></button>
+        <button data-action="skill2" class="act skill">◈<small>R</small></button>
+        <button data-action="skill1" class="act skill">✧<small>Q</small></button>
+        <button data-action="potion" class="act potion">♥<small>F</small></button><button data-action="interact" class="act interact">◎<small>E</small></button>
+        <button data-action="dodge" class="act dodge">➤<small>Рывок</small></button>
+        <button data-action="attack" class="act attack">⚔<small>Удар</small></button>
+      </div>
+    </div>
+    <div id="bossbar" class="hidden"><div id="bossname">ХРАНИТЕЛЬ ЗВОНА</div><div class="bar"><i id="bosshp"></i></div></div>
+  </div>
+  <div id="overlay" class="screen">
+    <div class="panel title-panel">
+      <div class="eyebrow">ХРОНИКИ ВЕЙРА · ГЛАВА I</div><h1>ПЕПЕЛ<br><em>КОРОНЫ</em></h1>
+      <p class="subtitle">Когда умолкли короли, колокола продолжили звонить.</p>
+      <div class="menu-buttons"><button id="newGame" class="primary">Начать путь</button><button id="continueGame" class="secondary">Продолжить</button><button id="controlsBtn" class="secondary">Управление и настройки</button></div>
+      <div class="footer-note">ОРИГИНАЛЬНАЯ ИСТОРИЯ · СОХРАНЕНИЕ В ЭТОМ БРАУЗЕРЕ</div>
+    </div>
+  </div>
+  <div id="modal" class="screen hidden"><div class="panel modal-panel"><button id="closeModal" class="close">×</button><div id="modalContent"></div></div></div>
+</div>
+<script src="game.js"></script>
+</body></html>
